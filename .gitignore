@@ -1,0 +1,85 @@
+# Byte-compiled / optimization files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python dependency files
+*.lock
+poetry.lock
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# User uploads, attachments, large media
+data/attachments/
+attachments/
+uploads/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.zip
+*.tar.gz
+
+# Generated assets and caches
+.cache/
+pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets and environment
+*.env
+.env.*
+secrets.json
+credentials.json
+*.pem
+*.key
+
+# PyInstaller
+dist/
+__pycache__/
+*.manifest
+*.spec
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.bak
+*.swp
+*.tmp
